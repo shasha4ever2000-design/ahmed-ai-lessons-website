@@ -3,7 +3,6 @@
 import { bootKernel, motion } from '../domains/motion/kernel';
 import { readFraction } from '../domains/learning/resume';
 import { bootReveal, bootCounters } from '../domains/motion/reveal';
-import { bootTilt, bootLantern } from '../domains/motion/pointer';
 import { on } from '../domains/shared/events';
 import { doneLessons, TOTAL_LESSONS } from '../domains/learning/progress';
 import { burstFrom } from '../domains/scenes/starburst';
@@ -15,8 +14,6 @@ bootKernel();
 document.querySelectorAll('.lesson-body > section, .lesson-body > figure, .lesson-body > .prose').forEach(el => el.setAttribute('data-reveal', ''));
 bootReveal();
 bootCounters();
-bootTilt();
-bootLantern();
 
 // Lesson cards anywhere on the page show a tick for finished lessons, and update live.
 function paintCards() {

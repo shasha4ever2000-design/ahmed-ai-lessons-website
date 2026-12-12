@@ -117,7 +117,7 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 /* ---------- Footer ---------- */
 .site-foot{border-top:1px solid var(--line);background:var(--surface);padding-block:56px 28px;font-size:.95rem}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:32px}
-.foot-grid h2{font:600 .85rem var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.foot-grid h2{font:500 .9rem var(--body);color:var(--muted);margin-bottom:10px}
 :root[lang=ar] .foot-grid h2{font-family:var(--body);text-transform:none;letter-spacing:0}
 .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .foot-grid a{text-decoration:none;color:var(--text-2)}
@@ -186,7 +186,7 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 .toc a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--text-2);border-inline-start:2px solid transparent}
 .toc a:hover{background:var(--surface-2);color:var(--text)}
 .toc a[aria-current=true]{border-inline-start-color:var(--accent);color:var(--text);background:var(--surface-2)}
-.small-title{font:600 .82rem var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.small-title{font:500 .9rem var(--body);color:var(--muted)}
 :root[lang=ar] .small-title{font-family:var(--body);letter-spacing:0;text-transform:none;font-size:.92rem}
 .done-toggle{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:0 14px;border-radius:var(--radius-sm);border:1px solid var(--line-2);background:transparent;cursor:pointer;font-weight:600;text-align:start}
 .done-toggle:hover{border-color:var(--accent)}
@@ -273,7 +273,7 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 .chat__fab:hover{background:var(--accent-hover)}
 .chat__panel{width:min(320px,calc(100vw - 32px));background:var(--surface);color:var(--text);border:1px solid var(--line-2);border-radius:16px;padding:16px;display:grid;gap:10px;box-shadow:var(--shadow)}
 .chat__head{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.chat__title{font-weight:700;font-size:1.05rem}
+.chat__title{font-weight:600;font-size:1.05rem}
 .chat__close{width:36px;height:36px;border:0;background:none;border-radius:10px;cursor:pointer;display:grid;place-items:center;color:var(--text-2)}
 .chat__intro{color:var(--text-2);font-size:.95rem}
 .chat__opt{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);text-decoration:none;cursor:pointer;color:var(--text);font-weight:600}
@@ -304,7 +304,7 @@ section.block{padding-block:clamp(56px,8vw,104px)}
   @page{margin:16mm 14mm}
   :root,[data-theme]{--bg:#fff;--surface:#fff;--surface-2:#f3f0eb;--text:#111;--text-2:#333;--line:#ccc;--line-2:#999;--accent-text:#7a4300;--accent-soft:#fff}
   body{background:#fff!important;color:#111;font-size:11.5pt}
-  body::before,body::after,.site-head,.site-foot,.newsletter,.lesson-aside,.lesson-end .done-toggle,.share,.pager,.read-bar,.lantern,.resume-pill,.toast,.starburst,.skip,.copy-btn,aside.chat{display:none!important}
+  body::before,body::after,.site-head,.site-foot,.newsletter,.lesson-aside,.lesson-end .done-toggle,.share,.pager,.read-bar,.resume-pill,.toast,.starburst,.skip,.copy-btn,aside.chat{display:none!important}
   .lesson-layout{display:block}
   main{padding:0}
   .wrap{max-width:none;padding:0}
